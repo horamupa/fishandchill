@@ -33,11 +33,16 @@ body {
 }
 
 .brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
   font-weight: 700;
   font-size: 1.15rem;
   color: var(--text);
   text-decoration: none;
 }
+
+.brand img { border-radius: 8px; }
 
 .langs { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; }
 
