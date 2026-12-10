@@ -285,6 +285,8 @@ main.article { max-width: 46rem; }
 .game-text > p { color: var(--muted); }
 .game-text > p + p { margin-top: 0.75rem; }
 .game .game-meta { color: var(--accent2); font-size: 0.85rem; font-weight: 600; }
+.game-text > .players { padding-left: 1rem; border-left: 3px solid var(--line); }
+.players strong { color: var(--text); }
 .game-text a:not(.cta) { color: var(--accent2); }
 .game img {
   width: min(220px, 50vw);
@@ -292,6 +294,17 @@ main.article { max-width: 46rem; }
   flex-shrink: 0;
   filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.45));
 }
+.app-shot { width: 170px; flex-shrink: 0; }
+.game .app-shot img { width: 100%; border-radius: 16%; filter: none; border: 1px solid var(--line); }
+.app-shot figcaption { margin-top: 0.4rem; color: var(--muted); font-size: 0.75rem; line-height: 1.35; text-align: center; }
+.game:has(.shots) { flex-wrap: wrap; }
+.shots { display: flex; gap: 1rem; width: 100%; }
+.shots img { flex: 1 1 0; width: 0; min-width: 0; }
+.compare { overflow-x: auto; margin: 0.75rem 0; }
+.compare table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.compare th, .compare td { padding: 0.55rem 0.75rem 0.55rem 0; text-align: left; border-bottom: 1px solid var(--line); }
+.compare td, .compare thead th { color: var(--muted); }
+.compare tbody th { font-weight: 600; }
 .checked {
   color: var(--muted);
   font-size: 0.85rem;
